@@ -14,4 +14,4 @@
 * [Магия](magic)
 
 Карта
-* [terrain](landscape)
+* [Ландшафт](landscape)
